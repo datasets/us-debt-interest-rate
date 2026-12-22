@@ -1,0 +1,26 @@
+The US government now pays an average of 3.6% on its debt, more than double the 1.6% it paid in January 2022 and the most since early 2009. This dataset gives the average interest rate on US Treasury debt at the end of every month since January 2001: overall, for bills, notes and bonds, and for every other type of federal security.
+
+## What stands out
+
+- **The bill for cheap money is still arriving.** Rates jumped in 2022, but the average moves slowly, because old low-rate debt is replaced only when it falls due. It has risen every year since 2021.
+- **Short-term debt has become the expensive kind.** Bills cost almost nothing in mid-2021 (0.05%) and 5.4% by the end of 2023. At 4.1% they still cost more than the government's 20 and 30-year bonds, at 3.5%. Bills first overtook bonds in November 2022.
+- **Old bonds kept getting cheaper for 20 years.** The average rate on long bonds fell from 8.5% in 2001 to 3.0% in 2022, as debt sold in the 1980s was paid off.
+
+## Data
+
+- `data/average-rates.csv`: one row per month, with the average rate on all debt, bills, notes, bonds, inflation-protected securities, floating rate notes, marketable debt and non-marketable debt.
+- `data/average-rates-by-security.csv`: one row per month and type of security, including savings bonds and the special securities held by government trust funds.
+
+Rates are percent a year.
+
+## Caveats
+
+These are averages over all debt outstanding, not the rate on new borrowing. For what the Treasury pays on new debt today, see the [Treasury yield curve](https://datahub.io/core/us-treasury-yield-curve). Rates on inflation-protected securities leave out the inflation adjustment, so they understate what that debt costs. The total for marketable debt is missing at the source for December 2004.
+
+## Source and licence
+
+US Treasury, Bureau of the Fiscal Service, [Average Interest Rates on U.S. Treasury Securities](https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/average-interest-rates-on-u-s-treasury-securities), through the Fiscal Data API, retrieved 22 December 2026. A work of the US federal government, in the public domain in the United States. We merged two spellings of the marketable total and dropped rows the source lists without a rate.
+
+## Upkeep
+
+Updated monthly. A GitHub Actions job rebuilds the files with `python3 scripts/build.py` after the Treasury posts the month-end rates, checks them and commits. The figures quoted above are to November 2026.
