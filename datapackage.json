@@ -65,7 +65,7 @@
           {
             "name": "all_debt",
             "type": "number",
-            "description": "Average rate on all interest-bearing US Treasury debt, percent a year."
+            "description": "Average rate on total interest-bearing US Treasury debt, percent a year. Follows the Treasury's definition, which leaves out inflation-protected securities and floating rate notes."
           },
           {
             "name": "bills",
@@ -95,12 +95,12 @@
           {
             "name": "total_marketable",
             "type": "number",
-            "description": "Average rate on all marketable debt, percent (blank in December 2004, missing at the source)."
+            "description": "Average rate on total marketable debt, percent (blank in December 2004, missing at the source). Follows the Treasury's definition, which leaves out inflation-protected securities and floating rate notes."
           },
           {
             "name": "total_non_marketable",
             "type": "number",
-            "description": "Average rate on all non-marketable debt, mostly held by government trust funds, percent."
+            "description": "Average rate on total non-marketable debt, mostly held by government trust funds, percent. Follows the Treasury's definition, which leaves out inflation-protected securities and floating rate notes."
           }
         ]
       }
@@ -144,8 +144,8 @@
   "views": [
     {
       "name": "average-rate",
-      "title": "The average rate on US government debt has more than doubled since 2022, to 3.6%",
-      "description": "Average interest rate on all interest-bearing US Treasury debt at the end of each month, percent a year. The low was 1.6% in January 2022; the rate is now the highest since early 2009.",
+      "title": "The average rate on US government debt has more than doubled since January 2022, to 3.6%",
+      "description": "The Treasury's average rate on its total interest-bearing debt at month end, which leaves out inflation-protected and floating rate notes. The low was 1.6% in January 2022; in November 2026 the rate was the highest since early 2009.",
       "resources": [
         "average-rates"
       ],
