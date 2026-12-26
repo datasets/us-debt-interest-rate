@@ -3,7 +3,7 @@ In November 2026 the US government paid an average of 3.6% on its debt, more tha
 ## What stands out
 
 - **The bill for cheap money is still arriving.** Rates jumped in 2022, but the average moves slowly, because old low-rate debt is replaced only when it falls due. It has risen every year since 2021.
-- **Short-term debt is no longer cheap.** Bills cost almost nothing in mid-2021 (0.05%) and 5.4% by the end of 2023. In November 2026 they still cost more than the government's 20 and 30-year bonds: 4.1% against 3.5%. Bills first overtook bonds in November 2022.
+- **Bills now cost more than the bonds already on the books.** Bills cost almost nothing in mid-2021 (0.05%) and 5.4% by the end of 2023. In November 2026 they still cost more than the average outstanding 20 or 30-year bond, 4.1% against 3.5%, as many of those bonds were sold when rates were lower. New borrowing is the other way round: on 30 November 2026 the yield was 5.3% on 30-year bonds and 4.3% on three-month bills. Bills first overtook bonds in November 2022.
 - **Old bonds kept getting cheaper for 20 years.** The average rate on long bonds fell from 8.5% in 2001 to 3.0% in 2022, as debt sold in the 1980s was paid off.
 
 ## Data

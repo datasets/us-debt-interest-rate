@@ -268,7 +268,7 @@
     },
     {
       "name": "bills-and-bonds",
-      "title": "Short-term debt used to be the cheap option; since late 2022 it has cost more than 30-year bonds",
+      "title": "Since late 2022 the average rate on Treasury bills has been above the average on outstanding long bonds",
       "description": "Average rate on Treasury bills, repaid within a year, and on Treasury bonds, which run for 20 or 30 years. Bills cost almost nothing in 2021 and 4.1% in November 2026.",
       "resources": [
         "average-rates"
