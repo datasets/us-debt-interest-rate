@@ -1,7 +1,7 @@
 {
   "name": "us-debt-interest-rate",
   "title": "Average Interest Rate on US Government Debt",
-  "description": "The US government pays an average of 3.6% on its debt, more than double the 1.6% of January 2022 and the most since early 2009. Average interest rates on Treasury bills, notes, bonds and every other type of federal debt, monthly since 2001.",
+  "description": "In November 2026 the US government paid an average of 3.6% on its debt, more than double the 1.6% of January 2022 and the most since early 2009. Average interest rates on Treasury bills, notes, bonds and every other type of federal debt, monthly since 2001.",
   "keywords": [
     "average interest rate on us debt",
     "national debt interest rate",
@@ -144,7 +144,7 @@
   "views": [
     {
       "name": "average-rate",
-      "title": "The average rate on US government debt has more than doubled since January 2022, to 3.6%",
+      "title": "The average rate on US government debt has more than doubled since January 2022",
       "description": "The Treasury's average rate on its total interest-bearing debt at month end, which leaves out inflation-protected and floating rate notes. The low was 1.6% in January 2022; in November 2026 the rate was the highest since early 2009.",
       "resources": [
         "average-rates"

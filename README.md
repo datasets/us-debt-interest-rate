@@ -1,9 +1,9 @@
-The US government now pays an average of 3.6% on its debt, more than double the 1.6% it paid in January 2022 and the most since early 2009. This dataset gives the average interest rate on US Treasury debt at the end of every month since January 2001: the Treasury's overall average, and the rate on bills, notes, bonds and every other type of federal security.
+In November 2026 the US government paid an average of 3.6% on its debt, more than double the 1.6% it paid in January 2022 and the most since early 2009. This dataset gives the average interest rate on US Treasury debt at the end of every month since January 2001: the Treasury's overall average, and the rate on bills, notes, bonds and every other type of federal security.
 
 ## What stands out
 
 - **The bill for cheap money is still arriving.** Rates jumped in 2022, but the average moves slowly, because old low-rate debt is replaced only when it falls due. It has risen every year since 2021.
-- **Short-term debt is no longer cheap.** Bills cost almost nothing in mid-2021 (0.05%) and 5.4% by the end of 2023. At 4.1% they still cost more than the government's 20 and 30-year bonds, at 3.5%. Bills first overtook bonds in November 2022.
+- **Short-term debt is no longer cheap.** Bills cost almost nothing in mid-2021 (0.05%) and 5.4% by the end of 2023. In November 2026 they still cost more than the government's 20 and 30-year bonds: 4.1% against 3.5%. Bills first overtook bonds in November 2022.
 - **Old bonds kept getting cheaper for 20 years.** The average rate on long bonds fell from 8.5% in 2001 to 3.0% in 2022, as debt sold in the 1980s was paid off.
 
 ## Data
